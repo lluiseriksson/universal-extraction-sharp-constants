@@ -1,0 +1,37 @@
+{
+  "schema": "UNIV-EXTRACT-CERT-1.0",
+  "id": "C11",
+  "mode": "explicit_4star_hash_family_audit",
+  "description": "Explicit GF(4) degree-3 4*-universal family (256 hashes): exact E_f Delta_f vs sharpened (1/2)*pi_1 and pi_1",
+  "field_q": 4,
+  "source_p": [
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      8
+    ],
+    [
+      1,
+      8
+    ]
+  ],
+  "claimed_expected_trace_dist": [
+    27,
+    64
+  ],
+  "claimed_pi_lo": [
+    322322916689,
+    549755813888
+  ],
+  "claimed_pi_hi": [
+    644645833379,
+    1099511627776
+  ]
+}

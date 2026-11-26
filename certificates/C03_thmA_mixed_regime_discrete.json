@@ -1,0 +1,47 @@
+{
+  "schema": "UNIV-EXTRACT-CERT-1.0",
+  "id": "C03",
+  "mode": "hq_fq_sharp_triangle_audit",
+  "submode": "discrete",
+  "description": "Mixed-regime 3-outcome distribution spanning both a > 2b and a <= 2b branches",
+  "p": [
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      6
+    ]
+  ],
+  "q": [
+    [
+      1,
+      5
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      7,
+      15
+    ]
+  ],
+  "claimed_err": [
+    7,
+    10
+  ],
+  "claimed_hq_err": [
+    337,
+    560
+  ],
+  "claimed_sq_err": [
+    115,
+    266
+  ]
+}

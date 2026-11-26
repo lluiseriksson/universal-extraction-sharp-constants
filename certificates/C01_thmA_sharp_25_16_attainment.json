@@ -1,0 +1,40 @@
+{
+  "schema": "UNIV-EXTRACT-CERT-1.0",
+  "id": "C01",
+  "mode": "hq_fq_sharp_triangle_audit",
+  "submode": "discrete",
+  "description": "Exact global sharpness attainment hq_err / sq_err = 25/16 at a_i/b_i = 3/2",
+  "p": [
+    [
+      3,
+      5
+    ],
+    [
+      2,
+      5
+    ]
+  ],
+  "q": [
+    [
+      2,
+      5
+    ],
+    [
+      4,
+      15
+    ]
+  ],
+  "claimed_err": [
+    2,
+    3
+  ],
+  "claimed_hq_err": [
+    5,
+    8
+  ],
+  "claimed_sq_err": [
+    2,
+    5
+  ],
+  "check_sharp_25_16": true
+}

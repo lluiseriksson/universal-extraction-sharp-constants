@@ -1,0 +1,25 @@
+{
+  "schema": "UNIV-EXTRACT-CERT-1.0",
+  "id": "C06",
+  "mode": "four_star_converse_sharp_constant_audit",
+  "description": "|Z|=4 (p=1/4): sign-flip -1/8 <= 0, exact sharp integer max C_sharp = 1/2 (+50.0% over 1/3)",
+  "z_size": 4,
+  "claimed_A": [
+    5,
+    8
+  ],
+  "claimed_B": [
+    9,
+    16
+  ],
+  "claimed_regime": "sqrtB_dominant",
+  "claimed_C_lo": [
+    1,
+    2
+  ],
+  "claimed_C_hi": [
+    1,
+    2
+  ],
+  "claimed_sign_flip": true
+}

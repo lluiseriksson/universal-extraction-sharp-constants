@@ -1,0 +1,25 @@
+{
+  "schema": "UNIV-EXTRACT-CERT-1.0",
+  "id": "C09",
+  "mode": "four_star_converse_sharp_constant_audit",
+  "description": "|Z|=16 (p=1/16): A-dominant rational regime, C_sharp = 30/79 ~ 0.37975 (+13.9% over 1/3)",
+  "z_size": 16,
+  "claimed_A": [
+    79,
+    64
+  ],
+  "claimed_B": [
+    173,
+    128
+  ],
+  "claimed_regime": "A_dominant",
+  "claimed_C_lo": [
+    30,
+    79
+  ],
+  "claimed_C_hi": [
+    30,
+    79
+  ],
+  "claimed_sign_flip": false
+}

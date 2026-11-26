@@ -1,0 +1,7 @@
+name = "univ-extract-cert"
+version = "0.1.0"
+defaultTargets = ["UnivExtractCert"]
+
+[[lean_lib]]
+name = "UnivExtractCert"
+srcDir = "lean"

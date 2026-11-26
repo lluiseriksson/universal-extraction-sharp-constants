@@ -1,0 +1,35 @@
+{
+  "schema": "UNIV-EXTRACT-CERT-1.0",
+  "id": "C13",
+  "mode": "strong_converse_2univ_audit",
+  "family_kind": "gf_affine_2star",
+  "description": "GF(3) 2*-universal affine family: Theorem C 1/2*err(., 1/2) strictly beats Regula-Cheng 1/2*err(., 1/3)",
+  "z_size": 3,
+  "source_p": [
+    [
+      3,
+      5
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      1,
+      5
+    ]
+  ],
+  "claimed_expected_err": [
+    3,
+    5
+  ],
+  "claimed_thmC_lb": [
+    9,
+    20
+  ],
+  "claimed_rc_lb": [
+    11,
+    30
+  ],
+  "require_strict_improvement": true
+}

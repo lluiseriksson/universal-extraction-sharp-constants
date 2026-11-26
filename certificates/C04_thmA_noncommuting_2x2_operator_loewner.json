@@ -1,0 +1,44 @@
+{
+  "schema": "UNIV-EXTRACT-CERT-1.0",
+  "id": "C04",
+  "mode": "hq_fq_sharp_triangle_audit",
+  "submode": "noncommuting_2x2",
+  "description": "Non-commuting 2x2 rational density matrices verifying exact Bures PGM and Loewner perfect-square (5M0-3I)^2/16 >= 0",
+  "A": [
+    [
+      3,
+      5
+    ],
+    [
+      1,
+      10
+    ],
+    [
+      2,
+      5
+    ]
+  ],
+  "B": [
+    [
+      1,
+      2
+    ],
+    [
+      -1,
+      10
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "require_noncommuting": true,
+  "claimed_sq_err": [
+    2351,
+    4950
+  ],
+  "claimed_hq_upper": [
+    2242897,
+    3136320
+  ]
+}
